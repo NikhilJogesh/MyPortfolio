@@ -1,99 +1,57 @@
-My Portfolio
-A modern, high-performance personal portfolio website built with React, Vite, and Tailwind CSS. It features a clean, dark-themed UI with smooth scroll animations and live integration with your GitHub projects.
+# MyPortfolio
 
-Live Demo: nikhiljogesh.vercel.app
+Source code for my personal portfolio site, built with React and Vite.
 
-Features
-Dynamic Project Showcase – Fetches your latest public repositories directly from the GitHub API.
+Live: https://nikhiljogesh.vercel.app/
 
-Contact Form – Integrated with EmailJS to send messages directly to your inbox.
+## Stack
 
-Smooth Animations – Scroll-triggered animations powered by Framer Motion.
+- React 18
+- Vite 5
+- Tailwind CSS
+- Framer Motion (animations)
+- EmailJS (contact form)
+- Lucide React (icons)
 
-Responsive Design – Fully optimized for mobile, tablet, and desktop viewports.
+## Project structure
 
-Dark Theme – Professional color scheme with a glassmorphism header.
+src/
+  components/
+    Layout.jsx
+    Hero.jsx
+    Projects.jsx
+    Contact.jsx
+  config.js      # personal info, project list, links — edit this to customize
+  App.jsx
+  main.jsx
+  index.css
+index.html
 
-Tech Stack
-React 18 – UI library
+## Running locally
 
-Vite – Build tool and development server
-
-Tailwind CSS – Utility-first styling
-
-Framer Motion – Animation library
-
-Lucide React – Icon set
-
-EmailJS – Client-side email sending
-
-Getting Started
-Prerequisites
-Node.js (v16 or later)
-
-npm or yarn
-
-Installation
-Clone the repository:
-
-bash
 git clone https://github.com/NikhilJogesh/MyPortfolio.git
 cd MyPortfolio
-Install dependencies:
-
-bash
 npm install
-Configure EmailJS (optional – required for the contact form to work):
-
-Create an account at EmailJS
-
-Set up a service and email template
-
-Open src/config.js and add your credentials:
-
-js
-export const EMAILJS_SERVICE_ID = 'your_service_id';
-export const EMAILJS_TEMPLATE_ID = 'your_template_id';
-export const EMAILJS_PUBLIC_KEY = 'your_public_key';
-Start the development server:
-
-bash
 npm run dev
-Open http://localhost:5173 in your browser.
 
-Building for Production
-bash
+The dev server runs on the default Vite port (usually http://localhost:5173).
+
+## Build
+
 npm run build
-The build output will be in the dist folder, ready for deployment to any static hosting service (Vercel, Netlify, etc.).
 
-Project Structure
-text
-MyPortfolio/
-├── src/
-│   ├── components/
-│   │   ├── Header.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Projects.jsx
-│   │   ├── Contact.jsx
-│   │   ├── Footer.jsx
-│   │   └── Layout.jsx
-│   ├── config.js          # GitHub username & EmailJS keys
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── index.html
-├── package.json
-├── tailwind.config.js
-├── postcss.config.js
-└── vite.config.js
-Customization
-Change the hero content – Edit src/components/Hero.jsx
+Output goes to dist/. Preview it locally with:
 
-Update your GitHub username – Change GITHUB_USERNAME in src/config.js
+npm run preview
 
-Modify the color scheme – Update Tailwind classes or extend the theme in tailwind.config.js
+## Configuration
 
-Add or remove sections – Edit src/App.jsx
+Most of the content (name, bio, project cards, social links, EmailJS keys) lives in src/config.js. Update the values there instead of digging through the components.
 
-License
-This project is open source and available under the MIT License.
+## Deployment
+
+Deployed on Vercel — pushes to main build and deploy automatically.
+
+## License
+
+No license specified.
