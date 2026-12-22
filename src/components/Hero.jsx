@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, Instagram } from 'lucide-react';
+import { Github, Linkedin } from 'lucide-react';
 
 const Hero = () => {
   return (
@@ -15,11 +15,10 @@ const Hero = () => {
             NIKHIL JOGESH
           </h1>
           <p className="text-xl sm:text-2xl md:text-3xl text-white/60 font-light mb-6">
-            Developer &amp; Creator
+            CSE undergraduate at VIT Chennai
           </p>
           <p className="text-base sm:text-lg text-white/50 max-w-2xl mx-auto leading-relaxed">
-            Building things for the web. Passionate about clean code, great design,
-            and sharing knowledge.
+            I build full-stack applications and applied AI prototypes. I’m seeking a Summer 2027 internship.
           </p>
         </motion.div>
 
@@ -39,29 +38,13 @@ const Hero = () => {
             <Github size={32} />
           </a>
           <a
-            href="#"
+            href="https://www.linkedin.com/in/nikhil-jogesh-b2ba47371/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-white/60 hover:text-white transition-colors duration-200"
             aria-label="LinkedIn"
           >
             <Linkedin size={32} />
-          </a>
-          <a
-            href="mailto:nikhil@example.com"
-            className="text-white/60 hover:text-white transition-colors duration-200"
-            aria-label="Email"
-          >
-            <Mail size={32} />
-          </a>
-          <a
-            href="#"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-white/60 hover:text-white transition-colors duration-200"
-            aria-label="Instagram"
-          >
-            <Instagram size={32} />
           </a>
         </motion.div>
 
