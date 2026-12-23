@@ -1,5 +1,4 @@
 import React from 'react';
-import Demo from './Demo';
 const projects = {
   "Ripple": [
     "Ripple",
@@ -36,7 +35,7 @@ export default function Projects() {
               <h3 className="font-bold text-2xl mb-2">{name}</h3>
               <p className="text-white/75 leading-relaxed">{description}</p>
             </div>
-            <Demo repo={repo} name={name} />
+            <a className="inline-block p-5 underline underline-offset-4" href={`https://github.com/NikhilJogesh/${repo}`}>View source ↗</a>
           </article>
         ))}
       </div>
