@@ -33,6 +33,11 @@ export default function Projects() {
           </a>
         ))}
       </div>
+      <article className="mt-12 border-t border-white/20 pt-8">
+        <h2 className="text-2xl font-bold mb-3">RoboRoarz 2024 · Singapore</h2>
+        <p className="max-w-2xl text-white/75 leading-relaxed">My school team was the only team selected from 30 schools to compete in Singapore. I competed in robot design, programmed a virtual robot to navigate mazes using block-based code, and raced a physical robot.</p>
+        <a className="inline-block mt-4 underline underline-offset-4" href="https://www.linkedin.com/feed/update/urn:li:activity:7366705348197478402/">View competition photos on LinkedIn ↗</a>
+      </article>
     </section>
   );
 }
