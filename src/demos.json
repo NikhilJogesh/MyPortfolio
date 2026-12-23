@@ -1,0 +1,58 @@
+{
+  "EDITH": [
+    [
+      "Immediate obstacle",
+      "A person is directly in the walking path.",
+      "Person directly ahead. Slow down."
+    ],
+    [
+      "Side hazard",
+      "Stairs appear slightly to the right.",
+      "Stairs ahead on your right."
+    ],
+    [
+      "Clear path",
+      "Background objects do not block the path.",
+      "Path ahead appears clear."
+    ],
+    [
+      "Relevance filter",
+      "Many objects are present; only the immediate vehicle matters.",
+      "Vehicle directly ahead. Slow down."
+    ]
+  ],
+  "Ripple": [
+    [
+      "2 hours",
+      "TT Block closes at 10 AM.",
+      "1607 students affected · 12 conflicts · 4 hours to recover"
+    ],
+    [
+      "6 hours",
+      "TT Block closes at 10 AM.",
+      "4820 students affected · 37 conflicts · 8 hours to recover"
+    ],
+    [
+      "12 hours",
+      "TT Block closes at 10 AM.",
+      "9640 students affected · 74 conflicts · 14 hours to recover"
+    ]
+  ],
+  "ecointel": [
+    [
+      "0 mm",
+      "Sample rainfall over 24 hours",
+      "No rainfall alert."
+    ],
+    [
+      "25 mm",
+      "Sample rainfall over 24 hours",
+      "Heavy rainfall: 25.0mm in 24h"
+    ],
+    [
+      "55 mm",
+      "Sample rainfall over 24 hours",
+      "Heavy rainfall: 55.0mm in 24h"
+    ]
+  ]
+}
