@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync, statSync} from 'node:fs';
 const cases = JSON.parse(readFileSync('src/demos.json', 'utf8'));
-for (const repo of ['Ripple','EDITH','ecointel','Blockchain-Voting-System']) {
+for (const repo of ['AIRDECK','Ripple','EDITH','ecointel','Blockchain-Voting-System']) {
   test(repo+' has a video and poster', () => {
     assert.equal(readFileSync('public/'+repo+'.webm').readUInt32BE(),0x1a45dfa3);
     assert.ok(statSync('public/'+repo+'.jpg').size>1000);

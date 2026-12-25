@@ -7,7 +7,7 @@ A compact React portfolio for presenting selected software projects, their inter
 ## What is included
 
 - Responsive hero, project grid, contact section, and footer.
-- Project cards for Ripple, EDITH, SecureVote, and EcoIntel.
+- Featured AIRDECK mixer with a live demo, plus project cards for Ripple, EDITH, SecureVote, and EcoIntel.
 - Local preview images stored under [`public/`](public/).
 - Direct links to each project repository, LinkedIn, and email contact.
 

@@ -21,12 +21,26 @@ const projects = {
 export default function Projects() {
   React.useEffect(() => {
     const id = window.location.hash.slice(1);
-    if (Object.hasOwn(projects, id)) document.getElementById(id)?.scrollIntoView();
+    if (id === "AIRDECK" || Object.hasOwn(projects, id)) document.getElementById(id)?.scrollIntoView();
   }, []);
   return (
     <section id="projects" className="max-w-6xl mx-auto px-6 pt-24">
       <h2 className="text-4xl font-bold mb-10">Selected projects</h2>
       <div className="grid md:grid-cols-2 gap-8">
+        <article id="AIRDECK" className="scroll-mt-24 md:col-span-2 lg:grid lg:grid-cols-5 rounded-xl overflow-hidden border border-white/20 items-center">
+          <video controls playsInline preload="none" poster="/AIRDECK.jpg" src="/AIRDECK.webm"
+            className="w-full aspect-video bg-black lg:col-span-3" aria-label="AIRDECK silent mixer walkthrough" />
+          <div className="p-5 lg:p-8 lg:col-span-2">
+            <p className="uppercase tracking-widest text-xs text-white/70 mb-3">Gesture-controlled DJ mixer</p>
+            <h3 className="font-bold text-3xl mb-3">AIRDECK</h3>
+            <p className="text-white/75 leading-relaxed">Pinch to isolate vocals, close a fist to cut drums, or move an open palm to sweep the filter. I built a four-channel mixer that tracks hands in the browser and crossfades between songs. You can also play without a camera.</p>
+            <p className="text-sm text-white/70 my-5">Next.js · TypeScript · MediaPipe · Web Audio</p>
+            <div className="flex flex-wrap gap-5 items-center">
+              <a className="inline-block px-4 py-3 bg-white text-black rounded-lg font-semibold hover:bg-white/90" href="https://nikhiljogesh.github.io/airdeck-demo/">Try the mixer ↗</a>
+              <a className="underline underline-offset-4 py-3" href="https://github.com/NikhilJogesh/AIRDECK">View source ↗</a>
+            </div>
+          </div>
+        </article>
         {Object.entries(projects).map(([repo, [name, description]]) => (
           <article key={repo} id={repo} className="scroll-mt-24 rounded-xl overflow-hidden border border-white/20">
             <video controls playsInline preload="none" poster={`/${repo}.jpg`} src={`/${repo}.webm`}
